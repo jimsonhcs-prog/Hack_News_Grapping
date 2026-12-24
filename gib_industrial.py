@@ -68,11 +68,16 @@ SOURCES: dict[str, str] = {
 
 # 支援 Interactions API 的最新模型備援清單（依速度、配額友善度與穩定性排序）
 MODELS_BACKUP: list[str] = [
-    "gemini-helium",
-    "gemini-3.5-flash-lite",
-    "gemini-4-hydrogen",
-    "gemini-3.8-flash",
-    "gemini-3.6-flash",
+        "gemini-3.8-flash",	                
+    	"gemini-4-neon",
+        "gemini-3.5-flash-lite",	        
+		"gemini-4-carbon",
+        "gemini-3.6-flash",	 
+        "gemini-helium",
+        "gemini-3.1-flash-lite",	        
+        "gemini-4-hydrogen",
+		"gemini-flash-latest",	            
+        "gemini-flash-lite-latest",	 
 ]
 
 SYSTEM_INSTRUCTION = (
